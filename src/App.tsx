@@ -314,10 +314,6 @@ export default function App({ route }: { route: Route }) {
       <div className="lane" aria-hidden="true" />
       <header className="sticky top-0 z-50 border-b border-rule bg-paper">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
-          <a href="/" aria-label={`${profile.name}, home`} className="display shrink-0 text-xl uppercase">
-            <span className="text-signal">{profile.name[0]}</span>
-            <span className="hidden sm:inline">{profile.name.slice(1)}</span>
-          </a>
           <nav aria-label="Sections" className="hidden gap-0.5 text-[15px] lg:flex">
             {NAV.map((item) => (
               <a key={item.href} href={item.href} className="whitespace-nowrap rounded-sm px-2.5 py-1.5 font-medium text-ink-2 transition-colors hover:bg-signal hover:text-paper">
@@ -325,7 +321,7 @@ export default function App({ route }: { route: Route }) {
               </a>
             ))}
           </nav>
-          <div className="flex items-center gap-1">
+          <div className="ml-auto flex items-center gap-1">
             <a href={profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" className="shrink-0 rounded-sm p-2 text-ink-2 transition-colors hover:bg-signal hover:text-paper">
               <Github className="h-5 w-5" />
             </a>
