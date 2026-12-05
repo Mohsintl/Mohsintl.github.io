@@ -314,10 +314,6 @@ export default function App({ route }: { route: Route }) {
       <div className="lane" aria-hidden="true" />
       <header className="sticky top-0 z-50 border-b border-rule bg-paper">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
-          <a href="/" aria-label={`${profile.name}, home`} className="display hidden shrink-0 text-xl uppercase sm:inline">
-            <span className="text-signal">{profile.name[0]}</span>
-            {profile.name.slice(1)}
-          </a>
           <nav aria-label="Sections" className="hidden gap-0.5 text-[15px] lg:flex">
             {NAV.map((item) => (
               <a key={item.href} href={item.href} className="whitespace-nowrap rounded-sm px-2.5 py-1.5 font-medium text-ink-2 transition-colors hover:bg-signal hover:text-paper">
