@@ -26,7 +26,6 @@ const NAV = [
 
 const STATUS: Record<Contribution['items'][number]['status'], string> = {
   merged: 'text-pass',
-  'in review': 'text-review',
   'co-authored': 'text-co',
 };
 
@@ -42,8 +41,6 @@ const TEST_RUN = [
 const TEST_TOTAL = '150 passed';
 
 const allItems = contributions.flatMap((c) => c.items);
-const landed = allItems.filter((i) => i.status !== 'in review').length;
-const inReview = allItems.length - landed;
 /** Distinct repositories: e2e shows up under both testing and community examples. */
 const projectCount = new Set(allItems.map((i) => i.url.split('/pull/')[0])).size;
 
@@ -438,7 +435,7 @@ export default function App({ route }: { route: Route }) {
         <section id="open-source" className="mx-auto max-w-6xl scroll-mt-16 px-4 pt-24">
           <SectionTitle
             title="Open source"
-            aside={`${landed} pull requests merged or co-authored across ${projectCount} projects, ${inReview} more in review.`}
+            aside={`${allItems.length} pull requests merged or co-authored across ${projectCount} projects.`}
           />
           {contributionGroups.map((group) => (
           <div key={group.id} className="mt-12 first-of-type:mt-0">

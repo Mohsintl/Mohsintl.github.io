@@ -117,7 +117,7 @@ export type Contribution = {
   project: string;
   projectUrl: string;
   about: string;
-  items: { label: string; url: string; status: 'merged' | 'in review' | 'co-authored' }[];
+  items: { label: string; url: string; status: 'merged' | 'co-authored' }[];
 };
 
 export const contributionGroups: { id: Contribution['group']; title: string; about: string }[] = [
@@ -157,7 +157,15 @@ export const contributions: Contribution[] = [
       { label: 'Fix flaky emoji verification between two users', url: 'https://github.com/element-hq/element-web/pull/35934', status: 'merged' },
       { label: 'Dismiss the service worker toast that broke four tests on Firefox and WebKit', url: 'https://github.com/element-hq/element-web/pull/35936', status: 'merged' },
       { label: 'Fix the flaky profile picture test', url: 'https://github.com/element-hq/element-web/pull/35935', status: 'merged' },
-      { label: 'Wait for the leave to sync before reopening a 1:1 chat', url: 'https://github.com/element-hq/element-web/pull/35941', status: 'in review' },
+    ],
+  },
+  {
+    group: 'tests',
+    project: 'Anki',
+    projectUrl: 'https://github.com/ankitects/anki',
+    about: 'Spaced-repetition flashcard app',
+    items: [
+      { label: 'Playwright test: copy selected tags with Ctrl+C', url: 'https://github.com/ankitects/anki/pull/5999', status: 'merged' },
     ],
   },
   {
@@ -168,7 +176,6 @@ export const contributions: Contribution[] = [
     items: [
       { label: 'Fix Select escaping of trailing double quotes (Python)', url: 'https://github.com/SeleniumHQ/selenium/pull/18292', status: 'merged' },
       { label: 'Find Select options by value with XPath (Python)', url: 'https://github.com/SeleniumHQ/selenium/pull/18305', status: 'merged' },
-      { label: 'Keep waiting when an element goes stale in three expected conditions (Python)', url: 'https://github.com/SeleniumHQ/selenium/pull/18319', status: 'in review' },
     ],
   },
   {
@@ -177,16 +184,7 @@ export const contributions: Contribution[] = [
     projectUrl: 'https://github.com/TabularisDB/tabularis',
     about: 'Database client for desktop and the browser',
     items: [
-      { label: 'Phone and tablet Playwright projects with a responsive smoke spec', url: 'https://github.com/TabularisDB/tabularis/pull/1612', status: 'in review' },
-    ],
-  },
-  {
-    group: 'tools',
-    project: 'test-reporter',
-    projectUrl: 'https://github.com/dorny/test-reporter',
-    about: 'Test results in GitHub Actions',
-    items: [
-      { label: 'Document when checks: write is needed', url: 'https://github.com/dorny/test-reporter/pull/865', status: 'in review' },
+      { label: 'Phone and tablet Playwright projects with a responsive smoke spec', url: 'https://github.com/TabularisDB/tabularis/pull/1612', status: 'merged' },
     ],
   },
   {
@@ -197,15 +195,6 @@ export const contributions: Contribution[] = [
     items: [
       { label: 'OmaDeck added as a community example', url: 'https://github.com/e2e-inc/e2e/pull/1707', status: 'merged' },
       { label: 'Automation Exercise added as a community example', url: 'https://github.com/e2e-inc/e2e/pull/1512', status: 'merged' },
-    ],
-  },
-  {
-    group: 'examples',
-    project: 'Selenium docs',
-    projectUrl: 'https://github.com/SeleniumHQ/seleniumhq.github.io',
-    about: 'The documentation on selenium.dev',
-    items: [
-      { label: 'Tested Java and Python examples for the Listeners page', url: 'https://github.com/SeleniumHQ/seleniumhq.github.io/pull/3000', status: 'in review' },
     ],
   },
   {
@@ -264,17 +253,7 @@ export const contributions: Contribution[] = [
     projectUrl: 'https://github.com/SimonSchubert/omalauncher',
     about: 'Android launcher in the Omarchy style',
     items: [
-      { label: 'Galaxy Z Fold inner screen counts as phone-shaped', url: 'https://github.com/SimonSchubert/omalauncher/pull/281', status: 'in review' },
-      { label: 'Keep panels open when their list is scrolled past its end', url: 'https://github.com/SimonSchubert/omalauncher/pull/282', status: 'in review' },
-    ],
-  },
-  {
-    group: 'other',
-    project: 'Paperclip',
-    projectUrl: 'https://github.com/paperclipai/paperclip',
-    about: 'Agent management platform',
-    items: [
-      { label: 'Reconcile stranded agents behind pending accounting', url: 'https://github.com/paperclipai/paperclip/pull/18590', status: 'in review' },
+      { label: 'Galaxy Z Fold inner screen counts as phone-shaped', url: 'https://github.com/SimonSchubert/omalauncher/pull/281', status: 'merged' },
     ],
   },
 ];
