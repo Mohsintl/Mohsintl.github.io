@@ -179,6 +179,15 @@ export const contributions: Contribution[] = [
     ],
   },
   {
+    group: 'tools',
+    project: 'test-reporter',
+    projectUrl: 'https://github.com/dorny/test-reporter',
+    about: 'Test results in GitHub Actions',
+    items: [
+      { label: 'Document when checks: write is needed', url: 'https://github.com/dorny/test-reporter/pull/865', status: 'merged' },
+    ],
+  },
+  {
     group: 'tests',
     project: 'Tabularis',
     projectUrl: 'https://github.com/TabularisDB/tabularis',
@@ -195,6 +204,16 @@ export const contributions: Contribution[] = [
     items: [
       { label: 'OmaDeck added as a community example', url: 'https://github.com/e2e-inc/e2e/pull/1707', status: 'merged' },
       { label: 'Automation Exercise added as a community example', url: 'https://github.com/e2e-inc/e2e/pull/1512', status: 'merged' },
+    ],
+  },
+  {
+    group: 'examples',
+    project: 'Selenium docs',
+    projectUrl: 'https://github.com/SeleniumHQ/seleniumhq.github.io',
+    about: 'The documentation on selenium.dev',
+    items: [
+      { label: 'Tested Java and Python examples for the Listeners page', url: 'https://github.com/SeleniumHQ/seleniumhq.github.io/pull/3000', status: 'merged' },
+      { label: 'Tested Java and JavaScript examples for the Expected Conditions page', url: 'https://github.com/SeleniumHQ/seleniumhq.github.io/pull/3009', status: 'merged' },
     ],
   },
   {
